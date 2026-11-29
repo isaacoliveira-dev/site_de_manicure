@@ -1,40 +1,60 @@
+<div align="center">
+
 # 💅 Site de Manicure e Pedicure
 
-Projeto de estudo desenvolvido com **HTML, CSS e JavaScript** como proposta de apresentação online para uma profissional autônoma da área de manicure e pedicure.
+**Uma proposta de presença digital para profissional autônoma**
 
-## 📌 Sobre o projeto
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
 
-A ideia surgiu por iniciativa própria: criar uma página simples e organizada que pudesse apresentar serviços e informações de um pequeno negócio.
+</div>
 
-O projeto foi desenvolvido e apresentado como uma proposta, mas não teve continuidade comercial.
+---
 
-**Importante:** os preços exibidos na página são demonstrativos, definidos durante o desenvolvimento. Eles não devem ser considerados valores reais ou atuais da profissional.
+## ✨ Sobre o projeto
 
-## 🛠️ Tecnologias utilizadas
+Projeto de estudo criado como proposta de página para apresentar serviços de manicure e pedicure.
 
-- **HTML5:** estrutura e conteúdo da página.
-- **CSS3:** estilos e apresentação visual.
-- **JavaScript:** recursos de interatividade implementados no projeto.
+A ideia foi desenvolver uma página simples, organizada e visualmente agradável para demonstrar como um pequeno negócio poderia apresentar seus serviços na internet.
 
-## 🎯 Objetivos e aprendizados
+O projeto foi apresentado como proposta, mas não teve continuidade comercial.
 
-- Praticar a criação de páginas web.
-- Aplicar HTML, CSS e JavaScript em um projeto prático.
-- Organizar conteúdo para apresentar serviços.
-- Entender como uma página web pode ajudar profissionais autônomos a divulgar seu trabalho.
-- Exercitar iniciativa, planejamento e desenvolvimento de uma proposta.
+> **Importante:** os preços exibidos são demonstrativos e não representam valores atuais ou confirmados da profissional.
+
+## 🧰 Tecnologias
+
+| Tecnologia | Aplicação |
+|---|---|
+| HTML5 | Estrutura e conteúdo |
+| CSS3 | Identidade visual e layout |
+| JavaScript | Recursos de interatividade previstos/implementados na página |
 
 ## ▶️ Como visualizar
 
-1. Faça o download ou clone este repositório.
+1. Clone ou baixe o repositório.
 2. Abra a pasta do projeto.
-3. Abra o arquivo `index.html` em um navegador.
+3. Abra `index.html` no navegador.
 
-## 📍 Status
+## 🎯 O que este projeto me ensinou
 
-Projeto desenvolvido para estudo e apresentação de uma proposta. Pode receber melhorias conforme meus conhecimentos em desenvolvimento web evoluírem.
+- Criar páginas web com HTML.
+- Trabalhar a apresentação visual com CSS.
+- Organizar informações de serviços.
+- Pensar na experiência de quem visita um site.
+- Transformar uma ideia em uma proposta prática.
+
+## 🚀 Possíveis melhorias
+
+- Revisar a adaptação para diferentes tamanhos de tela.
+- Aprimorar a navegação e acessibilidade.
+- Incluir informações reais somente com autorização da profissional.
+- Expandir as interações conforme meus estudos de JavaScript.
+
+## 📌 Status
+
+<img src="https://img.shields.io/badge/Status-Proposta%20de%20estudo-blue?style=flat-square" />
 
 ## 👨‍💻 Autor
 
-**Isaac Oliveira Pizo**  
-Estudante do Ensino Médio e do curso técnico em Desenvolvimento de Sistemas.
+**Isaac Oliveira Pizo** · Estudante de Desenvolvimento de Sistemas
