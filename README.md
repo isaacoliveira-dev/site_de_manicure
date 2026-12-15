@@ -1,60 +1,120 @@
-<div align="center">
+# 💅 Manicure & Pedicure
 
-# 💅 Site de Manicure e Pedicure
+### ✨ Beleza em cada detalhe. Tecnologia em cada experiência.
 
-**Uma proposta de presença digital para profissional autônoma**
+\<div align="center">
 
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
 
-</div>
+\
+
+
+\<img src="[https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=22&pause=1000&color=DB7093&center=true&vCenter=true&width=600&lines=Uma+presen%C3%A7a+digital+mais+profissional;Organiza%C3%A7%C3%A3o%2C+beleza+e+praticidade;Um+projeto+de+desenvolvimento+Front-End](https://readme-typing-svg.demolab.com?font=Poppins\&weight=500\&size=22\&pause=1000\&color=DB7093\&center=true\&vCenter=true\&width=600\&lines=Uma+presen%C3%A7a+digital+mais+profissional;Organiza%C3%A7%C3%A3o%2C+beleza+e+praticidade;Um+projeto+de+desenvolvimento+Front-End)" alt="Animação de texto"/>
+
+\</div>
 
 ---
 
-## ✨ Sobre o projeto
+## 🌸 Sobre o projeto
 
-Projeto de estudo criado como proposta de página para apresentar serviços de manicure e pedicure.
+O **Manicure & Pedicure** é um projeto de estudo desenvolvido com a proposta de criar uma presença digital para uma profissional autônoma da área da beleza.
 
-A ideia foi desenvolver uma página simples, organizada e visualmente agradável para demonstrar como um pequeno negócio poderia apresentar seus serviços na internet.
+A ideia surgiu da oportunidade de utilizar a tecnologia para solucionar uma necessidade comum entre pequenos profissionais: ter um espaço próprio para apresentar seus serviços, organizar informações e facilitar o contato com possíveis clientes.
 
-O projeto foi apresentado como proposta, mas não teve continuidade comercial.
+O resultado é uma proposta de página web que combina apresentação visual, organização e conceitos de experiência do usuário (UX).
 
-> **Importante:** os preços exibidos são demonstrativos e não representam valores atuais ou confirmados da profissional.
+## 🎯 Problema e solução
 
-## 🧰 Tecnologias
+**O problema identificado:**
 
-| Tecnologia | Aplicação |
-|---|---|
-| HTML5 | Estrutura e conteúdo |
-| CSS3 | Identidade visual e layout |
-| JavaScript | Recursos de interatividade previstos/implementados na página |
+Profissionais autônomos muitas vezes não possuem um espaço digital organizado para divulgar seus serviços e apresentar informações importantes aos clientes.
 
-## ▶️ Como visualizar
+**A solução proposta:**
 
-1. Clone ou baixe o repositório.
-2. Abra a pasta do projeto.
-3. Abra `index.html` no navegador.
+Desenvolver uma página web que centralize as informações da profissional em um único ambiente, proporcionando uma apresentação mais organizada e acessível.
 
-## 🎯 O que este projeto me ensinou
+### ✨ Principais objetivos
 
-- Criar páginas web com HTML.
-- Trabalhar a apresentação visual com CSS.
-- Organizar informações de serviços.
-- Pensar na experiência de quem visita um site.
-- Transformar uma ideia em uma proposta prática.
+- 💅 Apresentar os serviços de maneira organizada.
+- 🎨 Construir uma identidade visual agradável.
+- 📱 Proporcionar uma experiência de navegação intuitiva.
+- 📋 Facilitar o acesso às informações.
+- 🌐 Demonstrar como a tecnologia pode fortalecer pequenos negócios.
 
-## 🚀 Possíveis melhorias
+---
 
-- Revisar a adaptação para diferentes tamanhos de tela.
-- Aprimorar a navegação e acessibilidade.
-- Incluir informações reais somente com autorização da profissional.
-- Expandir as interações conforme meus estudos de JavaScript.
+## 🛠️ Tecnologias utilizadas
+
+\<div align="center">
+
+| Tecnologia | Finalidade                      |
+| :--------: | :------------------------------ |
+|            | Estruturação da página          |
+|            | Estilização e identidade visual |
+|            | Recursos de interatividade      |
+
+\</div>
+
+---
+
+## 📚 Aprendizados
+
+Durante o desenvolvimento, tive a oportunidade de trabalhar conceitos fundamentais do desenvolvimento Front-End:
+
+- Estruturação semântica com HTML5.
+- Estilização e organização de layouts com CSS3.
+- Conceitos de interatividade com JavaScript.
+- Organização de conteúdo e hierarquia visual.
+- Fundamentos de experiência do usuário (UX).
+- Transformação de uma necessidade em uma proposta de solução digital.
+
+---
+
+## 🚀 Evolução do projeto
+
+Algumas possibilidades de aprimoramento para futuras versões:
+
+- [ ] Aprimorar a responsividade.
+- [ ] Implementar melhorias de acessibilidade.
+- [ ] Integrar agendamento via WhatsApp.
+- [ ] Desenvolver uma galeria de trabalhos.
+- [ ] Expandir as funcionalidades com JavaScript.
+
+---
 
 ## 📌 Status
 
-<img src="https://img.shields.io/badge/Status-Proposta%20de%20estudo-blue?style=flat-square" />
+\<div align="center">
 
-## 👨‍💻 Autor
 
-**Isaac Oliveira Pizo** · Estudante de Desenvolvimento de Sistemas
+
+\</div>
+
+Projeto desenvolvido como proposta acadêmica e de aprendizado. Não houve continuidade comercial.
+
+> Os preços apresentados na página são demonstrativos e não representam valores atuais ou confirmados pela profissional.
+
+---
+
+## 👨‍💻 Desenvolvedor
+
+\<div align="center">
+
+### Isaac Oliveira Pizo
+
+**Estudante de Desenvolvimento de Sistemas**
+
+Explorando o desenvolvimento web, criando projetos e transformando ideias em soluções digitais.
+
+\<a href="[https://github.com/isaacoliveira-dev](https://github.com/isaacoliveira-dev)">   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://linkedin.com/in/isaac-oliveira-dev/](https://linkedin.com/in/isaac-oliveira-dev/)">   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
+
+\</div>
+
+---
+
+\<div align="center">
+
+**💗 Desenvolvido com dedicação, criatividade e aprendizado contínuo.**
+
+*Cada projeto é mais um passo na construção da minha trajetória em tecnologia.*
+
+\</div>
