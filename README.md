@@ -4,7 +4,9 @@
 
 ### ✨ Beleza em cada detalhe. Tecnologia em cada experiência.
 
-![Animação](https://readme-typing-svg.demolab.com?font=Poppins&size=20&pause=1000&color=DB7093&center=true&vCenter=true&width=600&lines=Uma+presen%C3%A7a+digital+mais+profissional;Organiza%C3%A7%C3%A3o+e+praticidade;Desenvolvimento+Front-End)
+
+![Animação](https://readme-typing-svg.demolab.com?font=Poppins&size=20&pause=1200&color=DB7093&center=true&vCenter=true&width=650&lines=Manicure+e+Pedicure;Beleza+e+cuidado+em+cada+detalhe;Conhe%C3%A7a+os+servi%C3%A7os+e+cuidados;Praticidade+e+eleg%C3%A2ncia+em+um+s%C3%B3+lugar)
+
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
