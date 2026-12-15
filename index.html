@@ -3,62 +3,119 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./index.css">
-    <link rel="stylesheet" href="/index.js">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <meta name="description" content="Manicure e pedicure com atendimento cuidadoso e personalizado.">
     <title>Manicure e Pedicure com a Ju</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./index.css">
 </head>
 <body>
-    <h1>Tabela de Valores</h1>
+    <header class="topo">
+        <nav class="navegacao">
+            <a class="marca" href="#inicio" aria-label="Ju Nail Designer - início">
+                <span class="marca-simbolo">JU</span>
+                <span>Ju Nail Designer</span>
+            </a>
+            <button class="menu" type="button" aria-label="Abrir menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="links">
+                <a href="#servicos">Serviços</a>
+                <a href="#sobre">Sobre</a>
+                <a class="botao-pequeno" href="#agendamento">Agendar horário</a>
+            </div>
+        </nav>
+    </header>
 
-    <div class="Valores">
-    
-        <div class="item">
-            <h2>Manicure</h2>
-            <p>Cutilagem, lixamento e esmaltação.</p>
-            <span>R$ 20,00</span>
-        </div>
-    
-        <div class="item">
-            <h2>Pedicure</h2>
-            <p>Cutilagem, lixamento e esmaltação dos pés.</p>
-            <span>R$ 23,00</span>
-        </div>
-    
-        <div class="item">
-            <h2>Manicure + Pedicure</h2>
-            <p>Pacote completo com mãos e pés.</p>
-            <span>R$ 40,00</span>
-        </div>
-    
-        <div class="item">
-            <h2>Esmaltação em Gel</h2>
-            <p>Maior durabilidade e brilho intenso.</p>
-            <span>R$ 50,00</span>
-        </div>
-    
-        <div class="item">
-            <h2>Alongamento em Gel</h2>
-            <p>Unhas resistentes com acabamento natural.</p>
-            <span>R$ 90,00</span>
-        </div>
-    
-        <div class="item">
-            <h2>Nail Art</h2>
-            <p>Decorações personalizadas para suas unhas.</p>
-            <span>A partir de R$ 10,00</span>
-        </div>
-    
-    </div>
-    
-    <div class="botão">
-      <button id="mensagem"  onclick="mostrarMensagem()">
-        Agendar seu Horario
-      </button>
-        <p id="Mensagem" hidden>Aqui coloca o texto</p>
-    </div>
-    <script>function mostrarMensagem(){
-    const texto = document.getElementById("Mensagem");
-    texto.hidden = !texto.hidden;
-}</script>
+    <main id="inicio">
+        <section class="apresentacao">
+            <div class="apresentacao-conteudo">
+                <div class="apresentacao-texto">
+                    <span class="selo">Manicure &amp; Nail Designer</span>
+                    <h1>Unhas cuidadas, beleza em cada detalhe.</h1>
+                    <p>Atendimento personalizado, produtos de qualidade e um cuidado especial em cada serviço.</p>
+                    <div class="acoes">
+                        <a class="botao" href="#agendamento">Agendar horário</a>
+                        <a class="link-servicos" href="#servicos">Ver tabela de valores</a>
+                    </div>
+                </div>
+                <div class="apresentacao-imagem" role="img" aria-label="Esmalte rosa sobre unhas bem cuidadas">
+                    <div class="cartao-imagem">
+                        <strong>Estética</strong>
+                        <span>feito com cuidado</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="informacoes" id="sobre" aria-label="Diferenciais do atendimento">
+            <div><strong>Atendimento personalizado</strong><span>Seu estilo em cada detalhe</span></div>
+            <div><strong>Produtos selecionados</strong><span>Qualidade e durabilidade</span></div>
+            <div><strong>Cuidado completo</strong><span>Conforto e acabamento</span></div>
+        </section>
+
+        <section class="servicos" id="servicos">
+            <div class="titulo-secao">
+                <span>Menu de serviços</span>
+                <h2>Tabela de valores</h2>
+            </div>
+
+            <div class="valores">
+                <article class="item">
+                    <h3>Manicure</h3>
+                    <p>Cutilagem, lixamento e esmaltação.</p>
+                    <strong>R$ 20,00</strong>
+                </article>
+
+                <article class="item destaque">
+                    <h3>Manicure + Pedicure</h3>
+                    <p>Pacote completo com mãos e pés.</p>
+                    <strong>R$ 40,00</strong>
+                </article>
+
+                <article class="item">
+                    <h3>Pedicure</h3>
+                    <p>Cutilagem, lixamento e esmaltação dos pés.</p>
+                    <strong>R$ 23,00</strong>
+                </article>
+
+                <article class="item">
+                    <h3>Esmaltação em Gel</h3>
+                    <p>Maior durabilidade e brilho intenso.</p>
+                    <strong>R$ 50,00</strong>
+                </article>
+
+                <article class="item">
+                    <h3>Alongamento em Gel</h3>
+                    <p>Unhas resistentes com acabamento natural.</p>
+                    <strong>R$ 90,00</strong>
+                </article>
+
+                <article class="item">
+                    <h3>Nail Art</h3>
+                    <p>Decorações personalizadas para suas unhas.</p>
+                    <strong>A partir de R$ 10,00</strong>
+                </article>
+            </div>
+        </section>
+
+        <section class="agendamento" id="agendamento">
+            <div>
+                <h2>Quer marcar seu horário?</h2>
+                <p>Escolha o serviço e entre em contato para combinar o melhor dia.</p>
+            </div>
+            <button id="mensagem" type="button">Agendar horário</button>
+            <p id="texto-agendamento" hidden>Entre em contato para agendar seu atendimento.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Ju Nail Designer</p>
+    </footer>
+
+    <script src="./index.js"></script>
 </body>
+</html>
