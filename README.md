@@ -29,14 +29,14 @@ O projeto nasceu da aplicação prática dos meus estudos em desenvolvimento Fro
 
 A direção visual acompanha a proposta do próprio site: tons rosados suaves, fundos claros e detalhes em vinho, equilibrados com tipografia elegante.
 
-| Cor | Aplicação | Código |
+| Amostra | Cor | Aplicação |
 |:--|:--|:--|
-| <img src="https://via.placeholder.com/18/fffafa/fffafa.png" alt=" " /> **Branco rosado** | Fundo principal | `#FFFAFA` |
-| <img src="https://via.placeholder.com/18/f7e2e7/f7e2e7.png" alt=" " /> **Rosa claro** | Destaques e áreas suaves | `#F7E2E7` |
-| <img src="https://via.placeholder.com/18/fbf2ed/fbf2ed.png" alt=" " /> **Creme rosado** | Transições e fundos | `#FBF2ED` |
-| <img src="https://via.placeholder.com/18/efcfd6/efcfd6.png" alt=" " /> **Rosa antigo** | Composição da apresentação | `#EFCFD6` |
-| <img src="https://via.placeholder.com/18/b74e70/b74e70.png" alt=" " /> **Rosa fechado** | Botões e elementos de ação | `#B74E70` |
-| <img src="https://via.placeholder.com/18/4a343b/4a343b.png" alt=" " /> **Vinho** | Seção de agendamento | `#4A343B` |
+| ![#FFFAFA](https://img.shields.io/badge/-%20-FFFAFA?style=flat-square) | **Branco rosado** · `#FFFAFA` | Fundo principal |
+| ![#F7E2E7](https://img.shields.io/badge/-%20-F7E2E7?style=flat-square) | **Rosa claro** · `#F7E2E7` | Destaques e áreas suaves |
+| ![#FBF2ED](https://img.shields.io/badge/-%20-FBF2ED?style=flat-square) | **Creme rosado** · `#FBF2ED` | Transições e fundos |
+| ![#EFCFD6](https://img.shields.io/badge/-%20-EFCFD6?style=flat-square) | **Rosa antigo** · `#EFCFD6` | Composição da apresentação |
+| ![#B74E70](https://img.shields.io/badge/-%20-B74E70?style=flat-square) | **Rosa fechado** · `#B74E70` | Botões e elementos de ação |
+| ![#4A343B](https://img.shields.io/badge/-%20-4A343B?style=flat-square) | **Vinho** · `#4A343B` | Seção de agendamento |
 
 **Tipografia:** Playfair Display nos títulos e DM Sans nos textos, criando contraste entre personalidade e legibilidade.
 
