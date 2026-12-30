@@ -1,97 +1,79 @@
 <div align="center">
 
-# 💅 MANICURE & PEDICURE
+# MANICURE & PEDICURE
 
-### Beleza em cada detalhe. Tecnologia em cada experiência.
+### Cuidado, beleza e praticidade em um só lugar.
 
-Uma proposta de presença digital para uma profissional autônoma da área da beleza.
+**Projeto de desenvolvimento Front-End**
 
 <br>
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Status](https://img.shields.io/badge/Status-Projeto%20de%20estudo-DB7093?style=for-the-badge)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222222)
+![Status](https://img.shields.io/badge/Status-Em%20desenvolvimento-B58A8A?style=flat-square)
 
 </div>
 
 ---
 
-## 🌸 Sobre o projeto
+## Visão geral
 
-O **Manicure & Pedicure** é um projeto de desenvolvimento Front-End criado com a proposta de construir uma presença digital para uma profissional autônoma do ramo da beleza.
+O **Manicure & Pedicure** é um projeto de interface web desenvolvido para apresentar os serviços de uma profissional autônoma da área da beleza.
 
-A ideia surgiu de uma necessidade prática: reunir em um só lugar a apresentação dos serviços e as informações importantes para quem deseja conhecer o trabalho da profissional.
+A proposta é oferecer uma presença digital clara e agradável, reunindo informações sobre os serviços em uma página de fácil navegação. O projeto também representa a aplicação prática dos conhecimentos adquiridos em desenvolvimento Front-End.
 
-Mais do que desenvolver uma página, o objetivo foi transformar uma necessidade real em uma solução digital simples, organizada e visualmente agradável.
+## Objetivos
 
-## 🎯 Problema e solução
+- Organizar e apresentar os serviços de forma clara.
+- Construir uma identidade visual coerente com o segmento de beleza.
+- Proporcionar uma navegação intuitiva em diferentes dispositivos.
+- Facilitar o acesso às informações e aos canais de contato.
+- Aplicar fundamentos de desenvolvimento web em um projeto prático.
 
-**O desafio**
+## Tecnologias
 
-Profissionais autônomos nem sempre possuem um espaço digital próprio e organizado para divulgar seus serviços e facilitar o contato com clientes.
-
-**A proposta**
-
-Criar uma página web que apresente os serviços de forma clara, valorize a identidade visual da profissional e ofereça uma navegação intuitiva.
-
-## ✨ Objetivos do projeto
-
-- 💅 Apresentar os serviços de maneira organizada.
-- 🎨 Desenvolver uma identidade visual alinhada ao segmento de beleza.
-- 📱 Trabalhar uma experiência de navegação simples.
-- 📋 Facilitar o acesso às informações.
-- 🌐 Aplicar conhecimentos de desenvolvimento web em uma situação prática.
-
-## 🛠️ Tecnologias utilizadas
-
-| Tecnologia | Utilização |
+| Tecnologia | Aplicação |
 |:--|:--|
-| **HTML5** | Estruturação e organização do conteúdo. |
-| **CSS3** | Estilização, cores, espaçamentos e layout. |
-| **JavaScript** | Implementação de recursos de interatividade. |
+| **HTML5** | Estruturação semântica e organização do conteúdo. |
+| **CSS3** | Estilização, composição visual e construção do layout. |
+| **JavaScript** | Recursos de interatividade e comportamento da interface. |
 
-## 🧠 O que pratiquei
+## Desenvolvimento e aprendizados
 
-Durante o desenvolvimento, tive contato com conceitos importantes de Front-End:
+Ao longo do projeto, foram praticados conceitos fundamentais de desenvolvimento Front-End:
 
-- Estruturação semântica com HTML.
-- Criação e organização de layouts com CSS.
+- Organização de páginas com HTML.
+- Estilização e composição de layouts com CSS.
 - Fundamentos de interatividade com JavaScript.
-- Hierarquia visual e apresentação de conteúdo.
+- Hierarquia visual e apresentação de informações.
 - Noções de experiência do usuário (UX).
-- Transformação de uma ideia em uma interface web.
+- Planejamento de uma interface a partir de uma necessidade prática.
 
-## 🚀 Melhorias planejadas
+## Próximas melhorias
 
-- [ ] Aprimorar a responsividade em diferentes telas.
-- [ ] Implementar melhorias de acessibilidade.
-- [ ] Integrar contato e agendamento via WhatsApp.
-- [ ] Criar uma galeria de trabalhos.
+- [ ] Refinar a responsividade para diferentes tamanhos de tela.
+- [ ] Aprimorar a acessibilidade e a navegação.
+- [ ] Integrar um canal de contato pelo WhatsApp.
+- [ ] Desenvolver uma galeria de trabalhos.
 - [ ] Expandir os recursos de interatividade.
 
-## 📌 Status e observações
+## Observações
 
-<div align="center">
+Este repositório apresenta um projeto de estudo e portfólio. A página não representa, por si só, uma operação comercial ativa.
 
-![Projeto de estudo](https://img.shields.io/badge/PROJETO-DE%20ESTUDO-DB7093?style=for-the-badge)
+**Nota:** os preços apresentados no site são demonstrativos e não foram confirmados como valores atuais pela profissional.
 
-</div>
-
-Este projeto foi desenvolvido como proposta de estudo e demonstração de conhecimentos iniciais em desenvolvimento web. Não representa uma operação comercial ativa.
-
-> **Importante:** os preços exibidos na página são demonstrativos e não foram confirmados como valores atuais pela profissional.
-
-## 👨‍💻 Desenvolvedor
+## Desenvolvedor
 
 <div align="center">
 
 ### Isaac Oliveira
 
-Estudante do Ensino Médio integrado ao Técnico em Desenvolvimento de Sistemas.
+Estudante do Ensino Médio integrado ao Técnico em Desenvolvimento de Sistemas, com interesse em desenvolvimento web e tecnologia.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Visite%20meu%20perfil-181717?style=for-the-badge&logo=github)](https://github.com/isaacoliveira-dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conecte--se-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/isaac-oliveira-dev/)
+[![GitHub](https://img.shields.io/badge/GitHub-Perfil-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/isaacoliveira-dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/isaac-oliveira-dev/)
 
 </div>
 
@@ -99,8 +81,6 @@ Estudante do Ensino Médio integrado ao Técnico em Desenvolvimento de Sistemas.
 
 <div align="center">
 
-💗 **Desenvolvido com dedicação, criatividade e aprendizado contínuo.**
-
-*Cada projeto é mais um passo na construção da minha trajetória em tecnologia.*
+*Projeto desenvolvido como parte da minha jornada de aprendizado em tecnologia.*
 
 </div>
